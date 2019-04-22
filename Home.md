@@ -1,5 +1,3 @@
-Welcome to the thewords wiki!
-
 再改一下
 ***
 
